@@ -12,3 +12,4 @@ C:\Users\bielawski.jakub\Documents\Programing 1\fighting\Fighting\obj\Debug\net9
 C:\Users\bielawski.jakub\Documents\Programing 1\fighting\Fighting\obj\Debug\net9.0\Fighting.pdb
 C:\Users\bielawski.jakub\Documents\Programing 1\fighting\Fighting\obj\Debug\net9.0\Fighting.genruntimeconfig.cache
 C:\Users\bielawski.jakub\Documents\Programing 1\fighting\Fighting\obj\Debug\net9.0\ref\Fighting.dll
+C:\Users\bielawski.jakub\Documents\Programing 1\fighting\Fighting\obj\Debug\net9.0\Fighting.sourcelink.json
